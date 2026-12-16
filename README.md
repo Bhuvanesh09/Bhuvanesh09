@@ -6,7 +6,7 @@ ML Engineer at [Sprinklr](https://www.sprinklr.com/), working on LLM optimizatio
 
 <!-- LATEST_POST_START -->
 
-> [**We are all word rotators**](https://bhuvanesh09.github.io/posts/we-are-all-word-rotators/) — This blog post argues that critics who dismiss LLMs as mere pattern matchers misunderstand the humility required in deep learning, where even experts admit we don't fully know how these models actually work.
+> [**We are all word rotators**](https://bhuvanesh09.github.io/posts/we-are-all-word-rotators/) — This post examines the hypocrisy of critics who dismiss LLMs as mere pattern matchers while human understanding of deep learning remains largely unknown.
 
 <!-- LATEST_POST_END -->
 
